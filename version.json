@@ -1,6 +1,6 @@
 {
-  "version": "1.4.1",
-  "build_number": 6,
-  "apk_url": "https://github.com/khalidfigo43/engaz/releases/download/v1.4.0/app-release.apk",
-  "changelog": "🚀 تحديث 1.4.1\n- إضافة امكانية ربط التذكيرات بالصلوات مثل فكرني بعد العصر اعمل كذا واضافة ايقونة جديدة\n- تحسين واجهة المستخدم\n- إصلاح بعض الأخطاء والمشكلات"
+  "version": "1.4.2",
+  "build_number": 7,
+  "apk_url": "https://github.com/khalidfigo43/engaz/releases/download/v1.4.2/app-release.apk",
+  "changelog": "🚀 تحديث 1.4.2\n- إضافة امكانية ربط التذكيرات بالصلوات مثل فكرني بعد العصر اعمل كذا\n- تحسين واجهة المستخدم\n- إصلاح بعض الأخطاء والمشكلات"
 }
