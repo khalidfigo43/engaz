@@ -1,7 +1,17 @@
 {
-  "version": "1.4.7",
-  "build_number": 12,
-  "apk_url": "https://github.com/khalidfigo43/engaz/releases/download/v1.4.7/app-release.apk",
-  "sha256": "c9023a8a5c6f871b87bccf94dc89cff69cdff2fbfbb1b1f39e9466ffd41be37b",
-  "changelog": "🚀 تحديث 1.4.7\n- التذكيرات بقت بتوصل في ميعادها حتى والموبايل في وضع توفير البطارية\n- المهمة المتكررة بالمنبه الحرج مابقتش بتفقد منبه الميعاد الجاي\n- زرار المايك في الويدجت بيفتح الإدخال بالصوت\n- شاشة اختبار التذكيرات في الإعدادات\n- التحديث بيتحقق من بصمة الملف قبل التثبيت\n- إصلاح أخطاء تانية"
+  "version": "1.4.8",
+  "build_number": 13,
+  "apk_url": "https://github.com/khalidfigo43/engaz/releases/download/v1.4.8/app-release.apk",
+  "sha256": "8be1f893be6178effd9c26181d473bd50861c7a9ccd5169bfdbd683ef6f0fd5e",
+  "apks": {
+    "arm64-v8a": {
+      "url": "https://github.com/khalidfigo43/engaz/releases/download/v1.4.8/app-arm64-v8a-release.apk",
+      "sha256": "55ae5160e69592ce220fb5302b572aba229463b43823f9d1a15848727c7e23fe"
+    },
+    "armeabi-v7a": {
+      "url": "https://github.com/khalidfigo43/engaz/releases/download/v1.4.8/app-armeabi-v7a-release.apk",
+      "sha256": "bcea0a52830ea1b02b801021db0cad77edfcd23ecc2ef9665851d4b3dbef4601"
+    }
+  },
+  "changelog": "🚀 تحديث 1.4.8\n- التذكير العادي بيفتح شاشة كاملة لما الموبايل مقفول، وفيها \"تمت\" و\"تأجيل\"\n- لو بتستخدم الموبايل، التذكير بيظهر إشعار فوق الشاشة بأزرار تمت وتأجيل\n- المنبه الحرج بيفتح شاشة كاملة\n- قائمة المهام بتعرض وقت كل مهمة وتاريخها، مع فواصل بين الأيام\n- التذكير المؤجل ما بقاش بيرن لمهمة اتمسحت أو خلصت\n- حجم التحديث بقى أصغر بكتير (حوالي 25 ميجا بدل 61)\n- مفتاح توقيع جديد للتطبيق\n- إصلاح أخطاء تانية"
 }
