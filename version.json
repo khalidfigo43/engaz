@@ -1,17 +1,17 @@
 {
-  "version": "1.4.8",
-  "build_number": 13,
-  "apk_url": "https://github.com/khalidfigo43/engaz/releases/download/v1.4.8/app-release.apk",
-  "sha256": "8be1f893be6178effd9c26181d473bd50861c7a9ccd5169bfdbd683ef6f0fd5e",
+  "version": "1.4.9",
+  "build_number": 14,
+  "apk_url": "https://github.com/khalidfigo43/engaz/releases/download/v1.4.9/app-release.apk",
+  "sha256": "89383bb26b33c7d4f8e29bd0b12d6eca38e78978ff65230fe517129a14661481",
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/khalidfigo43/engaz/releases/download/v1.4.8/app-arm64-v8a-release.apk",
-      "sha256": "55ae5160e69592ce220fb5302b572aba229463b43823f9d1a15848727c7e23fe"
+      "url": "https://github.com/khalidfigo43/engaz/releases/download/v1.4.9/app-arm64-v8a-release.apk",
+      "sha256": "224b2b0983537c6f4d9dc484da787da67569f70822e2a6afd958ddb5098b4d8a"
     },
     "armeabi-v7a": {
-      "url": "https://github.com/khalidfigo43/engaz/releases/download/v1.4.8/app-armeabi-v7a-release.apk",
-      "sha256": "bcea0a52830ea1b02b801021db0cad77edfcd23ecc2ef9665851d4b3dbef4601"
+      "url": "https://github.com/khalidfigo43/engaz/releases/download/v1.4.9/app-armeabi-v7a-release.apk",
+      "sha256": "2cc761055da9417bd0087b9cc3410aeeac13448f76ae509a7be6fe629b7c21b0"
     }
   },
-  "changelog": "🚀 تحديث 1.4.8\n- التذكير العادي بيفتح شاشة كاملة لما الموبايل مقفول، وفيها \"تمت\" و\"تأجيل\"\n- لو بتستخدم الموبايل، التذكير بيظهر إشعار فوق الشاشة بأزرار تمت وتأجيل\n- المنبه الحرج بيفتح شاشة كاملة\n- قائمة المهام بتعرض وقت كل مهمة وتاريخها، مع فواصل بين الأيام\n- التذكير المؤجل ما بقاش بيرن لمهمة اتمسحت أو خلصت\n- حجم التحديث بقى أصغر بكتير (حوالي 25 ميجا بدل 61)\n- مفتاح توقيع جديد للتطبيق\n- إصلاح أخطاء تانية"
+  "changelog": "🎨 تحديث 1.4.9: شكل جديد\n- الوضع الفاتح \"ورقة\": كروت بيضا هادية وعناوين بخط نسخ\n- الوضع الغامق \"أسود OLED\": أسود حقيقي بيوفر بطارية، والمهام خط زمني والوقت على اليمين\n- خطوط عربي جديدة جوه التطبيق\n- شاشة التذكير والإعدادات ولوحة الأداء بقوا بنفس الشكل الجديد\n- تقدر تختار الوضع من القائمة الجانبية: فاتح أو غامق أو حسب الموبايل"
 }
