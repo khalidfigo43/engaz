@@ -1,6 +1,7 @@
 {
-  "version": "1.4.6",
-  "build_number": 11,
-  "apk_url": "https://github.com/khalidfigo43/engaz/releases/download/v1.4.6/app-release.apk",
-  "changelog": "🚀 تحديث 1.4.6\n-اضافة المنبة الطويل عشان عم خالد حمدي \n- تحسين واجهة المستخدم\n- إصلاح بعض الأخطاء والمشكلات"
+  "version": "1.4.7",
+  "build_number": 12,
+  "apk_url": "https://github.com/khalidfigo43/engaz/releases/download/v1.4.7/app-release.apk",
+  "sha256": "c9023a8a5c6f871b87bccf94dc89cff69cdff2fbfbb1b1f39e9466ffd41be37b",
+  "changelog": "🚀 تحديث 1.4.7\n- التذكيرات بقت بتوصل في ميعادها حتى والموبايل في وضع توفير البطارية\n- المهمة المتكررة بالمنبه الحرج مابقتش بتفقد منبه الميعاد الجاي\n- زرار المايك في الويدجت بيفتح الإدخال بالصوت\n- شاشة اختبار التذكيرات في الإعدادات\n- التحديث بيتحقق من بصمة الملف قبل التثبيت\n- إصلاح أخطاء تانية"
 }
