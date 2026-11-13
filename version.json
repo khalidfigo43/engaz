@@ -1,17 +1,17 @@
 {
-  "version": "1.4.9",
-  "build_number": 14,
-  "apk_url": "https://github.com/khalidfigo43/engaz/releases/download/v1.4.9/app-release.apk",
-  "sha256": "89383bb26b33c7d4f8e29bd0b12d6eca38e78978ff65230fe517129a14661481",
+  "version": "1.4.10",
+  "build_number": 15,
+  "apk_url": "https://github.com/khalidfigo43/engaz/releases/download/v1.4.10/app-release.apk",
+  "sha256": "dcb7748cd8853d45be1542cec34d4be174a944c9f905048c2cc00c3456e22d34",
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/khalidfigo43/engaz/releases/download/v1.4.9/app-arm64-v8a-release.apk",
-      "sha256": "224b2b0983537c6f4d9dc484da787da67569f70822e2a6afd958ddb5098b4d8a"
+      "url": "https://github.com/khalidfigo43/engaz/releases/download/v1.4.10/app-arm64-v8a-release.apk",
+      "sha256": "715421223eae25e870f9b92052603d1a7e9d3dac09f7363c52affbee49259ae0"
     },
     "armeabi-v7a": {
-      "url": "https://github.com/khalidfigo43/engaz/releases/download/v1.4.9/app-armeabi-v7a-release.apk",
-      "sha256": "2cc761055da9417bd0087b9cc3410aeeac13448f76ae509a7be6fe629b7c21b0"
+      "url": "https://github.com/khalidfigo43/engaz/releases/download/v1.4.10/app-armeabi-v7a-release.apk",
+      "sha256": "316c82f74fee380e53ae7ac6ed4bced9cfb0b7bfecb0f05fb43963fca022fbb3"
     }
   },
-  "changelog": "🎨 تحديث 1.4.9: شكل جديد\n- الوضع الفاتح \"ورقة\": كروت بيضا هادية وعناوين بخط نسخ\n- الوضع الغامق \"أسود OLED\": أسود حقيقي بيوفر بطارية، والمهام خط زمني والوقت على اليمين\n- خطوط عربي جديدة جوه التطبيق\n- شاشة التذكير والإعدادات ولوحة الأداء بقوا بنفس الشكل الجديد\n- تقدر تختار الوضع من القائمة الجانبية: فاتح أو غامق أو حسب الموبايل"
+  "changelog": "🔧 تحديث 1.4.10\n- بعد \"تمت المهمة\" أو \"تأجيل\" في شاشة المنبه والموبايل مقفول، الموبايل بيرجع لشاشة القفل على طول بدل ما واجهة التطبيق تظهر"
 }
