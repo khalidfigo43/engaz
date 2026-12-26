@@ -1,17 +1,17 @@
 {
-  "version": "1.4.10",
-  "build_number": 15,
-  "apk_url": "https://github.com/khalidfigo43/engaz/releases/download/v1.4.10/app-release.apk",
-  "sha256": "dcb7748cd8853d45be1542cec34d4be174a944c9f905048c2cc00c3456e22d34",
+  "version": "1.4.11",
+  "build_number": 16,
+  "apk_url": "https://github.com/khalidfigo43/engaz/releases/download/v1.4.11/app-release.apk",
+  "sha256": "3eea7dd4e913777393c7e822ec1574e64844947f97e880318cec58f6d8e93f69",
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/khalidfigo43/engaz/releases/download/v1.4.10/app-arm64-v8a-release.apk",
-      "sha256": "715421223eae25e870f9b92052603d1a7e9d3dac09f7363c52affbee49259ae0"
+      "url": "https://github.com/khalidfigo43/engaz/releases/download/v1.4.11/app-arm64-v8a-release.apk",
+      "sha256": "2ba7fc96f5b29609b0fa628f05ffa2b1d75997b96e58eab36e48cececc047621"
     },
     "armeabi-v7a": {
-      "url": "https://github.com/khalidfigo43/engaz/releases/download/v1.4.10/app-armeabi-v7a-release.apk",
-      "sha256": "316c82f74fee380e53ae7ac6ed4bced9cfb0b7bfecb0f05fb43963fca022fbb3"
+      "url": "https://github.com/khalidfigo43/engaz/releases/download/v1.4.11/app-armeabi-v7a-release.apk",
+      "sha256": "f62c1dc73d59c8a2a17858a7fa9affdc7b29a45cca677d9578072e60527297f2"
     }
   },
-  "changelog": "🔧 تحديث 1.4.10\n- بعد \"تمت المهمة\" أو \"تأجيل\" في شاشة المنبه والموبايل مقفول، الموبايل بيرجع لشاشة القفل على طول بدل ما واجهة التطبيق تظهر"
+  "changelog": "🔧 تحديث 1.4.11\n- الرجوع لشاشة القفل بعد المنبه بقى فوري\n- 4 نغمات منبه جديدة، وكل نغمة بصوت مختلف\n- الاهتزاز ومدة الغفوة والتذكيرات المبكرة بقوا يمشوا على اختيارك\n- إضافة المهمة لتقويم الموبايل من شاشة التعديل\n- التصنيف والتكرار ظاهرين على كارت المهمة\n- إصلاح \"البحث عن تحديث\" والمهام الفرعية في الإضافة بالصوت"
 }
